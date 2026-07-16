@@ -2,7 +2,6 @@ import os
 import getpass
 import numpy as np
 
-# === GAMBIARRA DO BEM: Injetando o MiKTeX no PATH sem precisar de Admin ===
 usuario = getpass.getuser()
 caminhos_possiveis = [
     rf"C:\Users\{usuario}\AppData\Local\Programs\MiKTeX\miktex\bin\x64",
